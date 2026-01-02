@@ -2,7 +2,7 @@
 
 A laser-based image projector capable of drawing simple programmed shapes by precisely steering a laser beam with mirrors.  
 The system uses an STM32 microcontroller, servo-driven mirror assemblies, and a mechanically damped drive train to achieve smooth, repeatable motion.
-
+![img1](images/img1.jpg)  
 ## Features
 
 - **STM32-based control**  
