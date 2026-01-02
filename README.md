@@ -2,7 +2,7 @@
 
 A laser-based image projector capable of drawing simple programmed shapes by precisely steering a laser beam with mirrors.  
 The system uses an STM32 microcontroller, servo-driven mirror assemblies, and a mechanically damped drive train to achieve smooth, repeatable motion.
-![img1](images/img1.jpg)  
+![img1](images/img3.jpg)  
 ## Features
 
 - **STM32-based control**  
@@ -16,7 +16,7 @@ The system uses an STM32 microcontroller, servo-driven mirror assemblies, and a 
   - Further reduce output speed  
   - Minimize backlash  
   - Improve positional stability and smoothness
-
+![img2](images/img2.jpg)  
 - **3D-printed mechanical structure**  
   Frame, gears, mounts, and capstan components are all designed for 3D printing.
 
@@ -54,7 +54,7 @@ The system uses an STM32 microcontroller, servo-driven mirror assemblies, and a 
 5. Assemble the frame and align the mirror axes.  
 6. Install the laser module.  
 7. Connect the STM32 and verify PWM outputs.
-
+![img3](images/img1.jpg)  
 ## Usage
 
 - Upload firmware to the STM32.  
